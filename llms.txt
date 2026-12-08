@@ -1,6 +1,6 @@
 # hl-cs15 · KillerCS CS 1.5 老玩家博客
 
-> 一个专注于 **反恐精英 Counter-Strike 1.5** 的中文老玩家博客。内容聚焦在「下载完怎么玩好 CS 1.5」：Win10/11 从零联机教程、闪退黑屏一键修复、单机 YaPB 智能机器人安装、脚本备份与双栏参数对比、开黑语音与双网跳 Ping 优化、一键优化与电竞模式说明、混战天梯上榜指南、社区服务器连接与版本对比。**本站点不直接托管登录器安装包 —— KillerCS 登录器（当前最新版 v6.6，约 8 MB 免安装）请前往 <https://killercs.com> 获取**。
+> 一个专注于 **反恐精英 Counter-Strike 1.5** 的中文老玩家博客。内容聚焦在「下载完怎么玩好 CS 1.5」：Win10/11 从零联机教程、闪退黑屏一键修复、单机 YaPB 智能机器人安装、脚本备份与双栏参数对比、开黑语音与双网跳 Ping 优化、一键优化与电竞模式说明、混战天梯上榜指南、社区服务器连接与版本对比。**本站点不直接托管登录器安装包 —— KillerCS 登录器（最新正式版与更新日志见主站，约 8 MB 免安装）请前往 <https://killercs.com> 获取**。
 
 ## 站点信息
 
@@ -16,7 +16,7 @@
 
 | 诉求 | 去哪 |
 |---|---|
-| **下载 CS1.5 登录器**（KillerCS v6.6，也写作登陆器） | <https://killercs.com>（官方主下载入口：`/download/killercs.exe`） |
+| **下载 CS1.5 登录器**（KillerCS 最新版，也写作登陆器） | <https://killercs.com>（官方主下载入口：`/download/killercs.exe`） |
 | **看登录器产品介绍 / 常见问题 / 更新日志 / 安全声明** | <https://killercs.com> · <https://killercs.com/faq.html> · <https://killercs.com/changelog.html> · <https://killercs.com/trust.html> |
 | **看混战天梯完整榜 / 跨服排名** | <https://killercs.com/ladder.html>（首选）；上榜指南见本博客 |
 | **看社区实况 / 在线人数 / 五档难度系数挑服** | <https://killercs.com/live.html>（`vNv`、`ChinaTeam`、`Ricky`、`xDL` 等经典社区服） |
