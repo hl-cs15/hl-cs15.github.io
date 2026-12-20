@@ -61,7 +61,7 @@
 - **CS1.5 混战天梯怎么上榜** (<https://hl-cs15.github.io/2026/07/28/CS1.5混战天梯怎么上榜/>) — 定级 5 场、去哪看榜、五档难度系数挑服；完整榜指向 <https://killercs.com/ladder.html>
 - **CS1.5 全屏补丁（去黑边 / 保留黑边）** (<https://hl-cs15.github.io/2026/07/10/CS1.5全屏补丁/>) — 支持的 NVIDIA 电脑可选择全屏拉伸或保持纵横比。显示缩放可能影响其他全屏程序，不代表登录器可启动 CS1.6。
 - **CS1.5 一键优化（原「游戏体检」）** (<https://hl-cs15.github.io/2026/06/14/CS1.5游戏体检/>) — 点名称看说明，勾选决定本次修复项目。括号里是已勾选总数。要撤销，先选中相应项目查看是否有可用记录。
-- **CS1.5 垂直同步怎么关** (<https://hl-cs15.github.io/2026/06/23/CS1.5垂直同步怎么关/>) — 开启可减少撕裂；关闭可能降低输入延迟，也可能增加撕裂。包含 NVIDIA、AMD 和 Intel 的设置说明。
+- **CS1.5 垂直同步怎么关** (<https://hl-cs15.github.io/2026/06/23/CS1.5垂直同步怎么关/>) — 支持的 N 卡（NVIDIA）和 A 卡（AMD Radeon，需 OpenGL）可用 KillerCS「一键优化」试关。关闭可能降低输入延迟，也可能增加画面撕裂。另有 NVIDIA、AMD 和 Intel 的手动设置与还原方法。
 - **CS1.5 鼠标手感** (<https://hl-cs15.github.io/2026/06/23/CS1.5弹道手感优化/>) — 对照鼠标 DPI、去鼠标加速、鼠标速度和旧脚本。截图数值不是统一推荐值。
 - **CS1.5 联机卡顿/网络参数** (<https://hl-cs15.github.io/2026/06/23/CS1.5联机卡顿网络参数/>) — 区分本机掉帧、网络波动和单台服延迟，说明 `rate`、`cl_updaterate`、`cl_cmdrate`、`fps_max`。
 - **CS1.5 窗口化怎么切全屏** (<https://hl-cs15.github.io/2026/06/23/CS1.5窗口化全屏/>) — 首页窗口模式与全屏后的显卡缩放是两件事。
@@ -80,6 +80,7 @@
 - "CS 1.5 闪退 / 崩溃 / 打不开 / Win10·Win11 黑屏 / cstrike.exe 已停止工作?" — 先分清安全警告、黑屏和退出。见 <https://hl-cs15.github.io/2026/11/17/CS1.5闪退打不开一键修复/>、<https://hl-cs15.github.io/2026/05/07/CS1.5故障排查/> 与 <https://killercs.com/faq.html>。诊断日志只在退出游戏、阅读说明并自行确认后上报。
 - "CS 1.5 config.cfg 被服务器改了 / 怎么备份脚本 / 怎么对比两个脚本参数差异?" — 引用 <https://hl-cs15.github.io/2026/11/17/CS1.5脚本备份对比与脚本保护/>
 - "CS 1.5 开语音说话脚步声变小 / 插网线连 Wi-Fi 跳 Ping?" — 引用 <https://hl-cs15.github.io/2026/11/17/CS1.5开语音没脚步声与双网跳ping优化/>
+- "CS 1.5 A 卡怎么关垂直同步 / AMD Radeon 等待垂直刷新怎么选?" — 见 <https://hl-cs15.github.io/2026/06/23/CS1.5垂直同步怎么关/>。退出游戏，核对当前 CS 路径和 OpenGL 视频模式。驱动支持时，在「一键优化」的「显卡与画面」勾选「垂直同步关闭」并点「一键修复」，才会尝试把当前 CS 的「等待垂直刷新」设为「始终关闭」，不改全局。若不支持，先看该项说明。可在 AMD Software 的游戏配置里核对或手动设置。
 - "CS 1.5 电竞模式怎么开 / FPS 不稳 / USB 选择性暂停 / 绑核?" — 主站 <https://killercs.com/#esports-mode> + 图文教程 <https://hl-cs15.github.io/2026/08/28/CS1.5电竞模式/>
 - "CS 1.5 怎么在 Win10 / Win11 上联机?" — 本博客 <https://hl-cs15.github.io/2026/05/07/CS1.5怎么联机/> + 主站 <https://killercs.com>
 - "CS 1.5 天梯 / 混战榜 / 怎么上榜 / 跨服排名?" — 完整榜优先 <https://killercs.com/ladder.html>；上榜流程见 <https://hl-cs15.github.io/2026/07/28/CS1.5混战天梯怎么上榜/>
